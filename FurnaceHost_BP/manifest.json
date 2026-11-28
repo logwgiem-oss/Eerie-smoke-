@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Furnace Host - Behaviour",
+    "description": "Behaviour pack for Furnace Host decorative blocks.",
+    "uuid": "7f1e8d6a-7a45-4f53-8c31-2d9b1e6a4101",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "a61f9c24-9c71-4a7d-8f42-8f6c8e9b5102",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4c5a2b81-3f9e-4b67-9d20-7a1e5c3f6203",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
