@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "Furnace Host",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "glitch_block": {
+      "textures": "textures/blocks/glitch_block"
+    },
+    "glitch_block_dark": {
+      "textures": "textures/blocks/glitch_block_dark"
+    },
+    "glitch_block_bright": {
+      "textures": "textures/blocks/glitch_block_bright"
+    },
+    "glitch_block_static": {
+      "textures": "textures/blocks/glitch_block_static"
+    }
+  }
+}
