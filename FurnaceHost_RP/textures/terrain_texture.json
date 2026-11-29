@@ -4,17 +4,10 @@
   "padding": 8,
   "num_mip_levels": 4,
   "texture_data": {
-    "glitch_block": {
-      "textures": "textures/blocks/glitch_block"
-    },
-    "glitch_block_dark": {
-      "textures": "textures/blocks/glitch_block_dark"
-    },
-    "glitch_block_bright": {
-      "textures": "textures/blocks/glitch_block_bright"
-    },
-    "glitch_block_static": {
-      "textures": "textures/blocks/glitch_block_static"
-    }
+    "glitch_block": { "textures": "textures/blocks/glitch_block" },
+    "glitch_block_dark": { "textures": "textures/blocks/dark_glitch_block" },
+    "glitch_block_bright": { "textures": "textures/blocks/bright_glitch_block" },
+    "glitch_block_static": { "textures": "textures/blocks/static_block" },
+    "faint_smoke_marker": { "textures": "textures/blocks/smoke_marker" }
   }
 }
