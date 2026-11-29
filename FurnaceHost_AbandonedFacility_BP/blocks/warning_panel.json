@@ -5,7 +5,7 @@
       "identifier": "facility:warning_panel",
       "menu_category": {
         "category": "construction",
-        "group": "itemGroup.name.concrete"
+        "group": "minecraft:itemGroup.name.concrete"
       }
     },
     "components": {

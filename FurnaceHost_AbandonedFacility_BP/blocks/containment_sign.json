@@ -5,7 +5,7 @@
       "identifier": "facility:containment_sign",
       "menu_category": {
         "category": "construction",
-        "group": "itemGroup.name.concrete"
+        "group": "minecraft:itemGroup.name.concrete"
       }
     },
     "components": {
