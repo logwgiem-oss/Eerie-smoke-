@@ -1,7 +1,12 @@
 [
   {
-    "flipbook_texture": "textures/blocks/glitch_terminal",
+    "flipbook_texture": "textures/blocks/flicker_lamp",
     "atlas_tile": "redstone_lamp_on",
     "ticks_per_frame": 2
+  },
+  {
+    "flipbook_texture": "textures/blocks/flicker_lantern",
+    "atlas_tile": "sea_lantern",
+    "ticks_per_frame": 4
   }
 ]

@@ -17,13 +17,16 @@
       "textures": "textures/blocks/concrete_yellow"
     },
     "redstone_lamp_on": {
-      "textures": "textures/blocks/glitch_terminal"
+      "textures": "textures/blocks/flicker_lamp"
     },
     "sea_lantern": {
-      "textures": "textures/blocks/corrupted_lantern"
+      "textures": "textures/blocks/flicker_lantern"
     },
     "glowstone": {
       "textures": "textures/blocks/hazard_glowstone"
+    },
+    "target": {
+      "textures": "textures/blocks/facility_warning_panel"
     }
   }
 }
