@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "Furnace Host - Abandoned Facility Behaviour",
-    "description": "Placeable abandoned-facility props for Furnace Host.",
+    "description": "Placeable props and genuinely flickering light for Furnace Host.",
     "uuid": "c2a7d4e1-6f83-4b29-9d51-8e0a3f7c6214",
     "version": [
       1,
       0,
-      0
+      1
     ],
     "min_engine_version": [
       1,
@@ -22,8 +22,19 @@
       "version": [
         1,
         0,
-        0
+        1
       ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "a2c6e9d1-5b74-4f30-8c12-7e3a9d6b5108",
+      "version": [
+        1,
+        0,
+        1
+      ],
+      "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
@@ -34,6 +45,10 @@
         0,
         0
       ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
     }
   ]
 }

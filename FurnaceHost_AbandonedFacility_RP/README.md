@@ -1,18 +1,9 @@
 # Furnace Host — Abandoned Facility
 
-Standalone visual pack for Minecraft Bedrock/Education, paired with `FurnaceHost_AbandonedFacility_BP` for the placeable props. The pack includes animated facility lighting and the textures used by the custom props.
+The fluorescent fixture now changes its **actual block light emission** between level 15 and level 3 using a ticking block component and permutations. It is not just an animated texture. It may still be necessary to test lighting updates on the target Minecraft Education build; Bedrock lighting behaviour can vary by version.
 
-## Placeable props
-Use these commands in a world with both packs enabled:
+Enable both the Abandoned Facility resource pack and behaviour pack in world settings. Give the fixture with `/give @s facility:fluorescent_fixture`.
 
-- `/give @s facility:warning_panel` — red warning panel
-- `/give @s facility:cctv_monitor` — animated interference monitor
-- `/give @s facility:fluorescent_fixture` — flickering ceiling fixture
-- `/give @s facility:containment_sign` — containment warning sign
+Other placeable props: `facility:warning_panel`, `facility:cctv_monitor`, and `facility:containment_sign`.
 
-The props currently use full-block geometry; the texture is applied to all six faces. This keeps the first version simple and reliable for Bedrock-based Education builds. The CCTV and fluorescent textures animate through the resource-pack flipbook.
-
-## Existing visual overrides
-Powered redstone lamps flicker with red warning pulses, sea lanterns pulse cyan, and hazard blocks retain the industrial look. These are resource-pack overrides, not new vanilla block behaviours.
-
-Enable both the Abandoned Facility resource pack and behaviour pack in world settings. Compatibility depends on the Minecraft Education version and device; this pack has not been verified in a live Education world yet.
+The first-pass textures are being revised: the current full-cube presentation makes screen/sign artwork appear on every face, which is not a finished prop design. This version does not claim to provide a detailed 3D monitor or wall-mounted fixture.
