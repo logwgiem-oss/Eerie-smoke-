@@ -1,9 +1,0 @@
-{
-  "format_version": "1.16.100",
-  "minecraft": {
-    "texture_set": {
-      "color": "glitch_block",
-      "metalness_emissive_roughness": "glitch_block_mer"
-    }
-  }
-}
