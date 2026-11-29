@@ -1,21 +1,18 @@
-# Furnace Host — Abandoned Facility Resource Pack
+# Furnace Host — Abandoned Facility
 
-A Bedrock-format visual overhaul for a very eerie abandoned research facility.
+Standalone visual pack for Minecraft Bedrock/Education, paired with `FurnaceHost_AbandonedFacility_BP` for the placeable props. The pack includes animated facility lighting and the textures used by the custom props.
 
-## Facility atmosphere
-- Stained grey concrete, aged industrial metal and hazard-striped concrete.
-- **Flickering powered lights:** the powered redstone lamp uses a 16-frame animation with irregular dim/bright pulses and brief red warning flashes.
-- **Unstable cyan lamps:** sea lanterns use an 8-frame flicker animation.
-- **Warning panel texture:** a dark industrial panel with red warning bands is available as an atlas texture.
-- Corrupted terminal and static effects from the previous update remain available.
+## Placeable props
+Use these commands in a world with both packs enabled:
 
-## Try the lighting
-1. Place a redstone lamp and power it to see the irregular flicker.
-2. Place sea lanterns to see the slower cyan instability.
-3. Keep the pack enabled above any pack that also overrides these vanilla block textures.
+- `/give @s facility:warning_panel` — red warning panel
+- `/give @s facility:cctv_monitor` — animated interference monitor
+- `/give @s facility:fluorescent_fixture` — flickering ceiling fixture
+- `/give @s facility:containment_sign` — containment warning sign
 
-## Minecraft Education compatibility
-This pack uses Bedrock resource-pack manifests, terrain texture mappings, PNG textures and flipbook animation definitions. It does not require shaders, Vibrant Visuals or custom render pipelines. Support can vary by Education version and device; test in a copy of your world first. It has not been tested in a live Education world.
+The props currently use full-block geometry; the texture is applied to all six faces. This keeps the first version simple and reliable for Bedrock-based Education builds. The CCTV and fluorescent textures animate through the resource-pack flipbook.
 
-## Important
-The warning panel texture is an atlas asset at this stage; it is not yet assigned to a new placeable block. This pack changes visual assets only and does not add behaviour-pack code.
+## Existing visual overrides
+Powered redstone lamps flicker with red warning pulses, sea lanterns pulse cyan, and hazard blocks retain the industrial look. These are resource-pack overrides, not new vanilla block behaviours.
+
+Enable both the Abandoned Facility resource pack and behaviour pack in world settings. Compatibility depends on the Minecraft Education version and device; this pack has not been verified in a live Education world yet.

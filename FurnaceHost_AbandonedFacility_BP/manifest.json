@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Furnace Host - Abandoned Facility Behaviour",
+    "description": "Placeable abandoned-facility props for Furnace Host.",
+    "uuid": "c2a7d4e1-6f83-4b29-9d51-8e0a3f7c6214",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e4b8c2d6-1a95-47f3-8c20-6d9e5a1b7305",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "ad1c7e91-2f45-4b6e-9d18-6c8f3a2b7105",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

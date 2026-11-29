@@ -1,0 +1,19 @@
+{
+  "format_version": "1.1.0",
+  "facility:warning_panel": {
+    "textures": "facility_warning_panel",
+    "sound": "metal"
+  },
+  "facility:cctv_monitor": {
+    "textures": "facility_cctv_screen",
+    "sound": "metal"
+  },
+  "facility:fluorescent_fixture": {
+    "textures": "facility_fluorescent",
+    "sound": "metal"
+  },
+  "facility:containment_sign": {
+    "textures": "facility_containment_sign",
+    "sound": "metal"
+  }
+}

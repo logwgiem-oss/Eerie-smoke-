@@ -8,5 +8,15 @@
     "flipbook_texture": "textures/blocks/flicker_lantern",
     "atlas_tile": "sea_lantern",
     "ticks_per_frame": 4
+  },
+  {
+    "flipbook_texture": "textures/blocks/glitch_terminal",
+    "atlas_tile": "facility_cctv_screen",
+    "ticks_per_frame": 2
+  },
+  {
+    "flipbook_texture": "textures/blocks/flicker_lamp",
+    "atlas_tile": "facility_fluorescent",
+    "ticks_per_frame": 3
   }
 ]

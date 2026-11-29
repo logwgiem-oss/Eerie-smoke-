@@ -27,6 +27,18 @@
     },
     "target": {
       "textures": "textures/blocks/facility_warning_panel"
+    },
+    "facility_warning_panel": {
+      "textures": "textures/blocks/facility_warning_panel"
+    },
+    "facility_cctv_screen": {
+      "textures": "textures/blocks/glitch_terminal"
+    },
+    "facility_fluorescent": {
+      "textures": "textures/blocks/flicker_lamp"
+    },
+    "facility_containment_sign": {
+      "textures": "textures/blocks/facility_warning_panel"
     }
   }
 }
