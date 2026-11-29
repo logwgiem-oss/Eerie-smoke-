@@ -19,5 +19,9 @@
   "furnace_host:faint_smoke_marker": {
     "textures": "faint_smoke_marker",
     "sound": "stone"
+  },
+  "furnace_host:floor_fog_marker": {
+    "textures": "floor_fog_marker",
+    "sound": "stone"
   }
 }

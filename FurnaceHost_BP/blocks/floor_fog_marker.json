@@ -1,0 +1,20 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "furnace_host:floor_fog_marker",
+      "menu_category": { "category": "construction" }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": { "seconds_to_destroy": 0.5 },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": true,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": { "texture": "floor_fog_marker", "render_method": "blend" }
+      },
+      "minecraft:tick": { "interval_range": [200, 200], "looping": true },
+      "furnace_host:floor_fog_emitter": {}
+    }
+  }
+}
