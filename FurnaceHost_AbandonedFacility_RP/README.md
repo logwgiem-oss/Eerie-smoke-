@@ -1,17 +1,21 @@
 # Furnace Host — Abandoned Facility Resource Pack
 
-A separate visual add-on for a very eerie, abandoned research-facility atmosphere.
+A Bedrock-format visual overhaul for a very eerie, abandoned research facility.
 
-## First-pass texture overrides
-- Gray concrete: cold, stained concrete.
-- Iron block: aged, oxidised industrial metal.
-- Redstone lamp (off): dim, worn facility lighting.
-- Yellow concrete: industrial hazard-striping pattern.
+## Visual features
+- Stained concrete, oxidised industrial metal and hazard-striped concrete.
+- A corrupted terminal texture that animates when a redstone lamp is powered.
+- A corrupted sea-lantern texture and hazard-marked glowstone.
+- The animated terminal cycles through 16 frames, including cyan interference and brief red warning flashes.
 
-## Minecraft Education compatibility
-This uses a Bedrock-format resource-pack manifest and ordinary PNG texture overrides. It does not use shaders, Vibrant Visuals, custom render pipelines, or experimental lighting. Minecraft Education uses the Bedrock add-on/resource-pack system, but exact compatibility depends on the Education build and device. This pack has not been tested in a live Education world.
+## How to see the glitch effect
+Place a redstone lamp and power it. Its powered texture is replaced by the animated corrupted terminal. The animation uses Bedrock flipbook textures, not shaders or Vibrant Visuals.
+
+## Minecraft Education
+The pack uses a Bedrock resource-pack manifest, PNG terrain textures and the Bedrock flipbook texture format. It does not use shaders, Vibrant Visuals or custom render pipelines. Actual support can vary by Minecraft Education version and device; this pack has not yet been tested in a live Education world.
 
 ## Install
-Import the folder as a resource pack and activate it in a test world. Place it above other packs if another pack changes the same vanilla textures. It is separate from the Furnace Host behaviour pack and existing Furnace Host resources.
+Import and activate this resource pack in a test world. Put it above packs that also override the same vanilla textures. Keep the original Furnace Host behaviour and resource packs enabled for the custom blocks and particles.
 
-This first pass changes a small set of vanilla block textures and does not alter world behaviour. More facility signage, floor panels, warning details, and sound ambience can be added in later passes.
+## Notes
+The pack changes vanilla block appearances only; it does not add new block identifiers or gameplay behaviour. More custom facility signage, screen panels, corrupted textures and particle ambience can be added as further updates.

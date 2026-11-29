@@ -15,6 +15,15 @@
     },
     "concrete_yellow": {
       "textures": "textures/blocks/concrete_yellow"
+    },
+    "redstone_lamp_on": {
+      "textures": "textures/blocks/glitch_terminal"
+    },
+    "sea_lantern": {
+      "textures": "textures/blocks/corrupted_lantern"
+    },
+    "glowstone": {
+      "textures": "textures/blocks/hazard_glowstone"
     }
   }
 }
