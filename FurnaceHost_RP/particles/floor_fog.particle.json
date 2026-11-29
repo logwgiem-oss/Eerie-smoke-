@@ -46,15 +46,7 @@
           1.8,
           1.8
         ],
-        "facing_camera_mode": "direction_y",
-        "direction": {
-          "mode": "custom",
-          "custom_direction": [
-            0,
-            1,
-            0
-          ]
-        },
+        "facing_camera_mode": "emitter_transform_xz",
         "uv": {
           "texture_width": 64,
           "texture_height": 3072,
