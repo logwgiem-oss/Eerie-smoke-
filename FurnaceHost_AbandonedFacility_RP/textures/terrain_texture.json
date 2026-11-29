@@ -1,0 +1,20 @@
+{
+  "resource_pack_name": "Furnace Host - Abandoned Facility",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "concrete_gray": {
+      "textures": "textures/blocks/concrete_gray"
+    },
+    "iron_block": {
+      "textures": "textures/blocks/iron_block"
+    },
+    "redstone_lamp_off": {
+      "textures": "textures/blocks/redstone_lamp_off"
+    },
+    "concrete_yellow": {
+      "textures": "textures/blocks/concrete_yellow"
+    }
+  }
+}

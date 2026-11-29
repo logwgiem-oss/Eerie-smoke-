@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Furnace Host - Abandoned Facility",
+    "description": "A very eerie abandoned research-facility visual overhaul for Minecraft Education and Bedrock.",
+    "uuid": "ad1c7e91-2f45-4b6e-9d18-6c8f3a2b7105",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b9e6c2d4-8f31-4a70-a5d2-1c7e9b3f6208",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
