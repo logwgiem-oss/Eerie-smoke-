@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "facility:flickering_lamp",
+      "menu_category": {
+        "category": "construction",
+        "group": "minecraft:itemGroup.name.concrete"
+      },
+      "states": {
+        "facility:lit": [
+          false,
+          true
+        ]
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1
+      },
+      "minecraft:collision_box": true,
+      "minecraft:selection_box": true,
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "facility_flickering_lamp",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:tick": {
+        "interval_range": [
+          2,
+          4
+        ],
+        "looping": true
+      },
+      "facility:flicker_light": {}
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('facility:lit') == true",
+        "components": {
+          "minecraft:light_emission": 15
+        }
+      },
+      {
+        "condition": "q.block_state('facility:lit') == false",
+        "components": {
+          "minecraft:light_emission": 2
+        }
+      }
+    ]
+  }
+}

@@ -15,5 +15,21 @@
   "facility:containment_sign": {
     "textures": "facility_containment_sign",
     "sound": "metal"
+  },
+  "facility:flickering_lamp": {
+    "textures": "facility_flickering_lamp",
+    "sound": "metal"
+  },
+  "facility:cyan_flicker_lamp": {
+    "textures": "facility_cyan_flicker_lamp",
+    "sound": "metal"
+  },
+  "facility:glitch_terminal": {
+    "textures": "facility_glitch_terminal",
+    "sound": "metal"
+  },
+  "facility:hazard_glowstone": {
+    "textures": "facility_hazard_glowstone",
+    "sound": "metal"
   }
 }

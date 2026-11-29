@@ -16,18 +16,6 @@
     "concrete_yellow": {
       "textures": "textures/blocks/concrete_yellow"
     },
-    "redstone_lamp_on": {
-      "textures": "textures/blocks/flicker_lamp"
-    },
-    "sea_lantern": {
-      "textures": "textures/blocks/flicker_lantern"
-    },
-    "glowstone": {
-      "textures": "textures/blocks/hazard_glowstone"
-    },
-    "target": {
-      "textures": "textures/blocks/facility_warning_panel"
-    },
     "facility_warning_panel": {
       "textures": "textures/blocks/facility_warning_panel"
     },
@@ -39,6 +27,18 @@
     },
     "facility_containment_sign": {
       "textures": "textures/blocks/facility_warning_panel"
+    },
+    "facility_flickering_lamp": {
+      "textures": "textures/blocks/flicker_lamp"
+    },
+    "facility_cyan_flicker_lamp": {
+      "textures": "textures/blocks/flicker_lantern"
+    },
+    "facility_glitch_terminal": {
+      "textures": "textures/blocks/glitch_terminal"
+    },
+    "facility_hazard_glowstone": {
+      "textures": "textures/blocks/hazard_glowstone"
     }
   }
 }

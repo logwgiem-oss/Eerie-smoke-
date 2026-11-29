@@ -2,12 +2,12 @@
   "format_version": 2,
   "header": {
     "name": "Furnace Host - Abandoned Facility Behaviour",
-    "description": "Placeable props and genuinely flickering light for Furnace Host.",
+    "description": "Placeable facility props and flickering light blocks.",
     "uuid": "c2a7d4e1-6f83-4b29-9d51-8e0a3f7c6214",
     "version": [
       1,
       0,
-      1
+      2
     ],
     "min_engine_version": [
       1,
@@ -22,7 +22,7 @@
       "version": [
         1,
         0,
-        1
+        2
       ]
     },
     {
@@ -32,7 +32,7 @@
       "version": [
         1,
         0,
-        1
+        2
       ],
       "entry": "scripts/main.js"
     }
@@ -43,7 +43,7 @@
       "version": [
         1,
         0,
-        0
+        1
       ]
     },
     {
