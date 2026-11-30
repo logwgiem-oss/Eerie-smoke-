@@ -1,0 +1,1 @@
+tellraw @s {"rawtext":[{"text":"§6Furnace Host controls§r\n§e/function furnace_host/dormant§r - dormant\n§e/function furnace_host/stalk§r - stalk\n§e/function furnace_host/escalate§r - escalate\n§e/function furnace_host/hunt§r - hunt\n§e/function furnace_host/disappear§r - disappear"}]}
